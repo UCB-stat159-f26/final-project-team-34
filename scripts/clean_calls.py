@@ -63,9 +63,12 @@ def main():
         calls["Source"].isna(), "officer_initiated"
     ] = pd.NA
 
-    calls["priority"] = calls["Priority"].replace({
-        "Level": "Unknown"
-    })
+    calls["priority"] = (
+        calls["Priority"]
+        .str.strip()
+        .replace({"Level": "Unknown", "": "Unknown"})
+        .fillna("Unknown")
+    )
 
     # Identify explicitly recorded non-Berkeley addresses.
     calls["non_berkeley_address"] = (
