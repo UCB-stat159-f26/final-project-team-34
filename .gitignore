@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Local environments
+.venv/
+venv/
+.env/
+
+# Quarto-generated files
+.quarto/
+_freeze/
+
+# Operating system files
+.DS_Store
