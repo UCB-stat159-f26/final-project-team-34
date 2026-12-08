@@ -11,6 +11,7 @@ BASE_URL = "https://hub.arcgis.com/api/v3/datasets"
 
 DATASETS = {
     "calls_for_service.csv": "3be134af40954e19a3d308779a65f175_0",
+    "stop_data_2024_current.csv": "078f7d987228453ca30cf7a99311d8de_0",
     # Ken add Stop Data here if it uses the Hub API
 }
 
