@@ -11,8 +11,16 @@ BASE_URL = "https://hub.arcgis.com/api/v3/datasets"
 
 DATASETS = {
     "calls_for_service.csv": "3be134af40954e19a3d308779a65f175_0",
+    "stop_data_2024_current.csv": "078f7d987228453ca30cf7a99311d8de_0",
     # Ken add Stop Data here if it uses the Hub API
 }
+
+
+STOP_URL = (
+    "https://services7.arcgis.com/vIHhVXjE1ToSg0Fz/"
+    "arcgis/rest/services/"
+    "Berkeley_PD_Stop_Data_October_2020_Current/FeatureServer/0"
+)
 
 COLLISION_URL = (
     "https://services7.arcgis.com/vIHhVXjE1ToSg0Fz/"
@@ -177,6 +185,7 @@ def main():
         download_dataset(filename, dataset_id)
 
     download_feature_service("collision_data.csv", COLLISION_URL)
+    download_feature_service("stop_data.csv", STOP_URL)
 
 
 if __name__ == "__main__":
