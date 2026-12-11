@@ -19,6 +19,8 @@ project:
     - file: index.md
     - file: main_notebook.ipynb
       title: Main Research Report
+    - file: "reflections and contributions.ipynb"
+      title: Author Contributions and Reflections
     - title: Research Analyses
       children:
         - file: notebooks/02_stops_collisions.ipynb
