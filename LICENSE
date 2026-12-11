@@ -1,0 +1,13 @@
+# Licensing
+
+This project uses separate licenses for its original code and written research materials.
+
+**Code:** Original Python scripts and software written by the project authors are licensed under the MIT License.
+
+**Text and figures:** Original report text, documentation, and figures created by the project authors are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+**Data:** The Berkeley Police datasets belong to their original providers and remain subject to the providers' applicable terms and conditions. These datasets are not relicensed by the project authors.
+
+Third-party software, dependencies, and externally sourced materials retain their original licenses and attribution requirements.
+
+Copyright © 2026 Annie Devine and Kennard Hou.
