@@ -4,97 +4,173 @@ title: Berkeley Traffic Safety and Police Activity
 
 # Berkeley Traffic Safety and Police Activity
 
-**STAT 159 Final Project | UC Berkeley | Fall 2026**
+**STAT 159 Final Project | UC Berkeley | Fall 2026 | Team 34**
 
-This project examines relationships between traffic safety,
-police enforcement, and calls for service in Berkeley,
-California.
+How do police traffic stops, reported collisions, and
+traffic-related calls for service relate to one another
+in Berkeley?
 
-Using public datasets from the Berkeley Police Transparency
-Hub, we explore patterns in reported collisions, vehicle
-stops, and traffic-related police activity.
+This project investigates traffic safety and police
+activity using three datasets from the Berkeley Police
+Transparency Hub. We examine both relationships between
+different types of activity and patterns across time.
 
-Our goal is to understand how these measures vary over
-time, and whether different forms of traffic-related
-activity tend to move together.
+Our analyses cover four research questions across two
+study periods.
 
-## Data Sources
+[Read the full research report](main_notebook.ipynb)
 
-We use three Berkeley Police datasets:
+## Research Questions and Findings
 
-1. [Stop Data](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/pages/stop-data)
-2. [Collision Data / Traffic Safety](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/pages/traffic-safety)
-3. [Calls for Service](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/pages/cfs-stats)
+### RQ1. Do more vehicle stops correspond to more collisions?
 
-All datasets are publicly available through the
-Berkeley Police Transparency Hub.
+**Study period: January 2021 – December 2022**
 
-## Research Questions
+We compared 6,163 unique vehicle-stop events with
+1,681 reported collisions across 24 months.
 
-### 1. Traffic Stops and Collisions
+The overall Pearson correlation was **+0.117**, with
+a Spearman correlation of **+0.056**.
 
-Do months with more police vehicle stops also have
-more reported traffic collisions?
+These results show very little overall association
+between monthly vehicle stops and reported collisions.
+The relationship varied by year, and it does not
+establish whether enforcement affects traffic safety.
 
-[Read the analysis](notebooks/02_stops_collisions.ipynb)
+[Explore RQ1: Stops and Collisions](notebooks/02_stops_collisions.ipynb)
 
-### 2. Traffic-Related Calls and Vehicle Stops
+### RQ2. Do traffic-related calls align with vehicle stops?
 
-How closely do traffic-related calls for service
-align with police vehicle-stop activity?
+**Study period: January 2021 – December 2022**
 
-[Read the analysis](notebooks/04_calls_stops.ipynb)
+We compared the same 6,163 vehicle stops with 2,694
+selected traffic-related calls for service.
 
-### 3. Temporal Patterns in Traffic-Related Calls
+The Pearson correlation was **-0.174**, and the
+Spearman correlation was **-0.236**.
 
-How do traffic-related calls for service vary
-by time of day, day of week, and call priority?
+Monthly stop counts did not closely track the selected
+traffic-related calls. The correlation between
+month-to-month changes was especially weak (-0.060).
 
-[Read the analysis](notebooks/calls_analysis.ipynb)
+This analysis uses a deliberately narrow definition
+of traffic-related calls, excluding recorded
+traffic-stop calls and selected officer-initiated
+activity to reduce overlap.
 
-### 4. Collision Frequency and Severity
+[Explore RQ2: Traffic Calls and Stops](notebooks/04_calls_stops.ipynb)
 
-How do the frequency and severity of collisions vary
-by time of day and day of week?
+### RQ3. When do traffic-related calls occur?
 
-[Read the collision analysis](notebooks/collisions_analysis.ipynb)
+**Study period: January 2024 – December 2025**
 
-## Preliminary Findings
+We examined **11,134 traffic-related calls for service**
+by hour, weekday, category, and recorded priority.
 
-Our cross-dataset comparisons use monthly observations
-from January 2021 through December 2022.
+Key findings:
 
-| Comparison | Pearson correlation | Interpretation |
-|---|---:|---|
-| Vehicle stops vs. collisions | +0.117 | Very weak positive association |
-| Vehicle stops vs. selected traffic calls | -0.174 | Weak negative association |
+- Call frequency was highest between 4 PM and 5 PM.
+- Friday had the highest average daily call frequency;
+  Sunday had the lowest.
+- Levels 3 and 4 made up approximately 70.8% of the
+  selected traffic-related calls.
+- Parking-related calls, especially officer-initiated
+  calls, contributed substantially to the afternoon
+  spike and the prevalence of Level 4 priority.
 
-These findings suggest that recorded traffic
-enforcement, traffic-related calls, and collisions
-do not consistently move together from month to month.
+Removing parking-related calls reduced the overall
+proportion of Level 4 calls from 43.9% to about 5.1%.
 
-These are descriptive associations, not estimates
-of causal relationships. Dataset coverage,
-reporting practices, traffic exposure, and
-enforcement patterns all limit interpretation.
+These findings demonstrate that call classification
+strongly influences apparent temporal and priority
+patterns. Priority levels are recorded categories,
+not independently verified measures of severity.
 
-## Reproducibility
+[Explore RQ3: Call Timing and Priority](notebooks/calls_analysis.ipynb)
 
-The analyses use Python and Jupyter notebooks,
-with reusable functions and automated tests.
+### RQ4. When are collisions most frequent and severe?
 
-All source code, datasets' download scripts,
-figures, and results are available in the
-[GitHub repository](https://github.com/UCB-stat159-f26/final-project-team-34).
+**Study period: January 2024 – December 2025**
 
-A Binder launch badge and full reproducibility
-instructions will be added after the shared
-environment is finalized and verified.
+We analyzed **1,661 reported traffic collisions**,
+examining frequency and recorded injury severity.
 
-## Authors and Contributions
+Key findings:
 
-This project was completed collaboratively by
-two UC Berkeley STAT 159 students.
+- Collision counts peaked between 5 PM and 6 PM,
+  with 155 reported collisions.
+- Weekdays averaged approximately 44.2% more
+  collisions per day than weekends.
+- Friday had the highest average collision frequency;
+  Sunday had the lowest.
+- Among collisions with known injury status, about
+  64.2% involved some level of injury.
+- Serious or fatal collisions represented about
+  7.8% of collisions with known injury status.
+- Although weekdays had more collisions overall,
+  the serious-or-fatal proportion was higher on
+  weekends (9.2% versus 7.4% on weekdays).
 
-Individual contributions and reflections will
-be included in the final project website.
+The peak in collision frequency did not necessarily
+coincide with the highest proportion of severe
+collisions.
+
+[Explore RQ4: Collision Timing and Severity](notebooks/collisions_analysis.ipynb)
+
+## Overall Interpretation
+
+Across the four analyses, three important patterns
+emerge:
+
+1. Monthly vehicle-stop activity was not strongly
+   associated with collisions or the selected calls
+   for service during 2021–2022.
+2. Traffic-related calls and collisions during
+   2024–2025 were concentrated during weekday
+   afternoons, although call-category composition
+   strongly influenced those patterns.
+3. Periods with more collisions were not necessarily
+   the periods with the highest proportion of
+   serious or fatal collisions.
+
+The four questions use different observation periods
+and, in the case of calls for service, different
+operational definitions. Their counts should not
+be directly combined into one common sample.
+
+These findings are descriptive. They cannot establish
+the causal effect of police enforcement or estimate
+traffic risk without exposure measures such as
+vehicle-miles traveled.
+
+## Data and Methods
+
+The project uses three public datasets:
+
+- [Berkeley Police Stop Data](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/pages/stop-data)
+- [Berkeley Traffic Safety / Collision Data](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/pages/traffic-safety)
+- [Berkeley Police Calls for Service](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/pages/cfs-stats)
+
+Analyses use Python, pandas, scientific computing
+libraries, plots, documented reusable functions,
+and automated validation tests.
+
+The stop-comparison analyses use 2021–2022 because
+the historical stop dataset does not have continuous
+coverage through 2025. The recent temporal analyses
+use 2024–2025.
+
+## Reproducibility and Project Materials
+
+The [GitHub repository](https://github.com/UCB-stat159-f26/final-project-team-34)
+contains the project source code, data download and
+cleaning scripts, analysis notebooks, saved figures,
+and test suite.
+
+See the full research report and individual analyses
+for further methodological details, sensitivity
+analyses, and limitations.
+
+A working Binder badge and the final author
+contributions/reflections will be incorporated
+following verification by both team members.
