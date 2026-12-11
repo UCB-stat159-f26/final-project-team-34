@@ -1,0 +1,27 @@
+AI Documentation
+STAT 159 Final Project - Team 34
+Berkeley Traffic Safety and Police Activity
+
+Annie Devine
+
+AI tool used: ChatGPT
+
+I used ChatGPT throughout the project to help with developing scripts, debugging, and summarizing some findings.
+
+Data Preparation:
+- Troubleshooting download scripts to use ArcGIS API.
+- Developing unit tests for data preparation functions.
+
+Data Analysis and Visualization:
+- Assisting with the interpretation of results and identification of limitations.
+- Improving figure titles, labels, formatting, and readability.
+
+Reproducibility and Debugging:
+- Developing the Makefile, and automated notebook execution script.
+- Troubleshooting conda environments and python dependancies. 
+- Troubleshooting Binder execution.
+
+Documentation:
+- Assisting formating portions of the main narrative notebook and README.
+
+AI assistance was used throughout the development process, including generating portions of the code and written documentation.
