@@ -13,11 +13,12 @@ project:
     - reproducible research
 
   exclude:
-    - main_notebook.ipynb
     - reflections.ipynb
 
   toc:
     - file: index.md
+    - file: main_notebook.ipynb
+      title: Main Research Report
     - title: Research Analyses
       children:
         - file: notebooks/02_stops_collisions.ipynb
