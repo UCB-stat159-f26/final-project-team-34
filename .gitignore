@@ -21,3 +21,4 @@ _freeze/
 # Raw and processed datasets
 data/raw/*.csv
 data/processed/*.csv
+_build/

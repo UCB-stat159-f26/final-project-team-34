@@ -1,0 +1,34 @@
+version: 1
+
+project:
+  title: Berkeley Traffic Safety and Police Activity
+  description: >
+    A reproducible analysis of Berkeley Police traffic
+    stops, collisions, and calls for service.
+  github: https://github.com/UCB-stat159-f26/final-project-team-34
+  keywords:
+    - Berkeley
+    - traffic safety
+    - police transparency
+    - reproducible research
+
+  exclude:
+    - main_notebook.ipynb
+    - reflections.ipynb
+
+  toc:
+    - file: index.md
+    - title: Research Analyses
+      children:
+        - file: notebooks/02_stops_collisions.ipynb
+          title: Stops vs. Collisions
+        - file: notebooks/04_calls_stops.ipynb
+          title: Traffic Calls vs. Stops
+        - file: notebooks/calls_analysis.ipynb
+          title: Traffic Calls by Time and Priority
+
+site:
+  template: https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%401.4.1/book-theme.zip
+  title: Berkeley Traffic Safety
+  options:
+    favicon: null
