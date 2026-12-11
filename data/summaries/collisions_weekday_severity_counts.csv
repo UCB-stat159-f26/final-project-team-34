@@ -1,0 +1,8 @@
+weekday,No Injury,Possible Injury,Minor Injury,Serious Injury,Fatal,Unspecified Injury
+Monday,77,35,90,15,1,1
+Tuesday,92,39,111,22,1,0
+Wednesday,99,50,108,13,1,0
+Thursday,87,41,99,18,1,0
+Friday,100,49,127,23,1,1
+Saturday,78,28,78,15,2,0
+Sunday,61,18,63,14,2,0
