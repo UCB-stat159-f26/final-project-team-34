@@ -57,9 +57,7 @@ by time of day, day of week, and call priority?
 How do the frequency and severity of collisions vary
 by time of day and day of week?
 
-The supporting analysis will be linked here after
-the collision notebook is incorporated into the
-shared repository.
+[Read the collision analysis](notebooks/collisions_analysis.ipynb)
 
 ## Preliminary Findings
 
