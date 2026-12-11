@@ -6,6 +6,9 @@ title: Berkeley Traffic Safety and Police Activity
 
 **STAT 159 Final Project | UC Berkeley | Fall 2026 | Team 34**
 
+[![Binder](https://static.mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/UCB-stat159-f26/final-project-team-34/main)
+
+
 How do police traffic stops, reported collisions, and
 traffic-related calls for service relate to one another
 in Berkeley?
