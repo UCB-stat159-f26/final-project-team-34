@@ -8,7 +8,6 @@ title: Berkeley Traffic Safety and Police Activity
 
 [![Binder](https://static.mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/UCB-stat159-f26/final-project-team-34/main)
 
-
 How do police traffic stops, reported collisions, and
 traffic-related calls for service relate to one another
 in Berkeley?
@@ -173,7 +172,3 @@ and test suite.
 See the full research report and individual analyses
 for further methodological details, sensitivity
 analyses, and limitations.
-
-A working Binder badge and the final author
-contributions/reflections will be incorporated
-following verification by both team members.
