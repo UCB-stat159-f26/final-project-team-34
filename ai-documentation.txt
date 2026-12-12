@@ -25,3 +25,19 @@ Documentation:
 - Assisting formatting portions of the main narrative notebook and README.
 
 AI assistance was used throughout the development process, including generating portions of the code and written documentation.
+
+Kennard Hou
+
+AI tool used: ChatGPT
+
+I used ChatGPT throughout the project to help with data analysis, writing and debugging code, and setting up the project website.
+
+
+- Assisting with cleaning and organizing the Berkeley Police Stop Data.
+
+- Troubleshooting date ranges, missing data, and monthly aggregation.
+
+- Troubleshooting Python scripts, Jupyter notebooks, and Git issues.
+
+- Helping draft and organize sections of the main research report.
+
