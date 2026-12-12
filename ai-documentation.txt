@@ -18,10 +18,10 @@ Data Analysis and Visualization:
 
 Reproducibility and Debugging:
 - Developing the Makefile, and automated notebook execution script.
-- Troubleshooting conda environments and python dependancies. 
+- Troubleshooting conda environments and python dependencies. 
 - Troubleshooting Binder execution.
 
 Documentation:
-- Assisting formating portions of the main narrative notebook and README.
+- Assisting formatting portions of the main narrative notebook and README.
 
 AI assistance was used throughout the development process, including generating portions of the code and written documentation.
