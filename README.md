@@ -57,7 +57,7 @@ Detailed analyses are available in the following notebooks:
 - `scripts/`: Data downloading, cleaning, and analysis functions.
 - `tests/`: Automated unit tests.
 - `main_notebook.ipynb`: Main research narrative.
-- `reflections.ipynb`: Author contributions and reflections.
+- `reflections and contributions.ipynb`: Author contributions and reflections.
 - `environment.yml`: Conda environment specification.
 - `Makefile`: Automated reproducibility workflow.
 - `myst.yml`: Project website configuration.
@@ -124,6 +124,6 @@ Because the source datasets are periodically updated, newly downloaded data may 
 
 ## Additional Documentation
 
-- [Author Contributions and Reflections](reflections.ipynb)
+- [Author Contributions and Reflections](reflections%20and%20contributions.ipynb)
 - [AI Documentation](ai-documentation.txt)
 - [License](LICENSE)
